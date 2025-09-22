@@ -1,0 +1,17 @@
+.jumbotron {
+  padding-top: 6rem;
+  background-color: rgb(28, 224, 208);
+}
+
+#about {
+  background-color: rgb(28, 224, 208);
+}
+#Projects {
+  background-color: rgb(28, 224, 208);
+}
+#contact {
+  background-color: rgb(28, 224, 208);
+}
+section {
+  padding-top: 5rem;
+}
